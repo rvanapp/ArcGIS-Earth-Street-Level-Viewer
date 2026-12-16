@@ -35,6 +35,18 @@ This utility does not indicate or identify locations where street-level imagery 
 
 This is an independent utility and is not affiliated with or endorsed by Esri or any third-party imagery provider.
 
+## Screenshots
+
+### Adding Config File
+![ArcGIS Earth Street-Level Viewer](screenshots/ArcGIS%20Earth%20Street%20Level%20Viewer%20Config.png)
+
+### Ctrl + Right Click
+Pulls up popup showing coordinates and elevation as well as link to ground level imagery.
+![ArcGIS Earth Street-Level Viewer](screenshots/ArcGIS%20Earth%20Street%20Level%20Viewer%20Ctrl%20Right%20Click.png)
+
+### Google Street View Imagery From Link
+![ArcGIS Earth Street-Level Viewer](screenshots/ArcGIS%20Earth%20Street%20Level%20Viewer%20Google%20Street%20View.png)
+
 ## License
 
 Copyright (c) 2026 Ryan Van Appledorn
