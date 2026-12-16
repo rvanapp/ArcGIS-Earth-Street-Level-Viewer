@@ -1,0 +1,17 @@
+<Placemark>
+  <name>Street-Level Viewer Utility</name>
+  <description>
+    <![CDATA[
+      <br>
+      Latitude:  $LATITUDE<br>
+      Longitude: $LONGITUDE<br>
+      Elevation: $ELEVATION meters ASL<br><br>
+      <a href="$GOOGLESV" target="_blank">
+        Google Streetview
+      </a>
+    ]]>
+  </description>
+  <Point>
+    <coordinates>$COORDINATES</coordinates>
+  </Point>
+</Placemark>
